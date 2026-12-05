@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/ParabolInc/parabol",
-  "tag": "v15.37.1",
-  "version": "15.37.1",
-  "commit": "93f0e35ad54b2a865304df781efbd8337e52ff78",
-  "archive_url": "https://codeload.github.com/ParabolInc/parabol/tar.gz/93f0e35ad54b2a865304df781efbd8337e52ff78",
-  "archive_sha256": "8acd4831bb72b891e408bf27ad98708a91123f3d27bcd56eff1fcd775dc6b8a2"
+  "tag": "v16.16.0",
+  "version": "16.16.0",
+  "commit": "c232bc2153fad6e0cd4d0c527ca473379f4b2880",
+  "archive_url": "https://codeload.github.com/ParabolInc/parabol/tar.gz/c232bc2153fad6e0cd4d0c527ca473379f4b2880",
+  "archive_sha256": "2dcf02da7cfa63a8dfc9f6968ffe688c3ce04ad1ab6b0d88b0887ce8e7f997cc"
 }
